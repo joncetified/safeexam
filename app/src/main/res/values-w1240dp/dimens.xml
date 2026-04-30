@@ -1,0 +1,5 @@
+<resources>
+    <dimen name="screen_padding">32dp</dimen>
+    <dimen name="section_spacing">20dp</dimen>
+    <dimen name="card_corner">28dp</dimen>
+</resources>

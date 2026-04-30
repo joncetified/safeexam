@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/homeFragment"
+        android:icon="@android:drawable/ic_menu_view"
+        android:title="@string/home_label" />
+    <item
+        android:id="@+id/coursesFragment"
+        android:icon="@android:drawable/ic_menu_agenda"
+        android:title="@string/courses_label" />
+    <item
+        android:id="@+id/assignmentsFragment"
+        android:icon="@android:drawable/ic_menu_edit"
+        android:title="@string/assignments_label" />
+    <item
+        android:id="@+id/calendarFragment"
+        android:icon="@android:drawable/ic_menu_my_calendar"
+        android:title="@string/calendar_label" />
+    <item
+        android:id="@+id/profileFragment"
+        android:icon="@android:drawable/ic_menu_manage"
+        android:title="@string/profile_label" />
+</menu>
